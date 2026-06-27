@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+sqlalchemy
+pydantic
+pydantic-settings
+python-dotenv
+stera-sdk[mediapipe]==0.0.4
+imageio-ffmpeg==0.6.0
